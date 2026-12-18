@@ -1,0 +1,113 @@
+project:
+  type: book
+
+lang: zh
+
+book:
+  title: "Fox Aid 医疗急救指南"
+  author: "Konru"
+  date: "2026/11/25"
+  output-file: fox-aid-guide
+  chapters:
+    - index.qmd
+    - part: first-aid/overview.qmd
+      contents:
+        - section: "急救基础"
+          contents:
+            - first-aid/general-approach/general-approach.qmd
+            - first-aid/general-approach/psychological-first-aid.qmd
+            - first-aid/general-approach/hand-hygiene.qmd
+            - first-aid/general-approach/oxygen-administration.qmd
+        - section: "复苏"
+          contents:
+            - first-aid/resuscitation/unresponsive-and-breathing-normally.qmd
+            - first-aid/resuscitation/unresponsive-and-abnormal-breathing-adolescent-and-adult.qmd
+            - first-aid/resuscitation/unresponsive-and-abnormal-breathing-baby-and-child.qmd
+            - first-aid/resuscitation/unresponsive-and-abnormal-breathing-when-a-defibrillator-is-available.qmd
+            - first-aid/resuscitation/unresponsive-and-abnormal-breathing-with-suspected-opioid-overdose.qmd
+            - first-aid/resuscitation/drowning.qmd
+        - section: "呼吸问题"
+          contents:
+            - first-aid/breathing-problems/breathing-difficulties.qmd
+            - first-aid/breathing-problems/choking.qmd
+            - first-aid/breathing-problems/asthma-attack.qmd
+            - first-aid/breathing-problems/croup.qmd
+        - section: "创伤"
+          contents:
+            - first-aid/trauma/severe-bleeding.qmd
+            - first-aid/trauma/chest-and-abdomen-injuries.qmd
+            - first-aid/trauma/amputation.qmd
+            - first-aid/trauma/cuts-and-grazes.qmd
+            - first-aid/trauma/dental-avulsion.qmd
+            - first-aid/trauma/friction-blisters.qmd
+            - first-aid/trauma/burns.qmd
+            - first-aid/trauma/flash-eye.qmd
+            - first-aid/trauma/fractures-sprains-and-strains.qmd
+            - first-aid/trauma/spinal-injury.qmd
+            - first-aid/trauma/head-injury-and-concussion.qmd
+            - first-aid/trauma/acute-lower-back-pain.qmd
+            - first-aid/trauma/mammal-bites.qmd
+            - first-aid/trauma/insect-bites-or-stings.qmd
+            - first-aid/trauma/aquatic-animal-injuries.qmd
+            - first-aid/trauma/snakebites.qmd
+            - first-aid/trauma/poisoning.qmd
+            - first-aid/trauma/nosebleeds.qmd
+        - section: "常见病症与急症"
+          contents:
+            - first-aid/medical-conditions/chest-pain-cardiac.qmd
+            - first-aid/medical-conditions/stroke.qmd
+            - first-aid/medical-conditions/allergic-reaction-and-anaphylaxis.qmd
+            - first-aid/medical-conditions/shock.qmd
+            - first-aid/medical-conditions/diabetic-emergency-hypoglycemia.qmd
+            - first-aid/medical-conditions/seizure.qmd
+            - first-aid/medical-conditions/feeling-faint.qmd
+            - first-aid/medical-conditions/fever.qmd
+            - first-aid/medical-conditions/abdominal-pain.qmd
+            - first-aid/medical-conditions/emergency-childbirth.qmd
+            - first-aid/medical-conditions/sore-throat.qmd
+            - first-aid/medical-conditions/earache.qmd
+            - first-aid/medical-conditions/headache.qmd
+            - first-aid/medical-conditions/hiccups.qmd
+        - section: "环境相关问题"
+          contents:
+            - first-aid/environmental/hyperthermia.qmd
+            - first-aid/environmental/dehydration.qmd
+            - first-aid/environmental/hypothermia.qmd
+            - first-aid/environmental/frostbite.qmd
+            - first-aid/environmental/altitude-sickness.qmd
+            - first-aid/environmental/decompression-illness.qmd
+            - first-aid/environmental/motion-sickness.qmd
+        - section: "心理痛苦"
+          contents:
+            - first-aid/mental-distress/traumatic-event.qmd
+            - first-aid/mental-distress/suicidal-ideation.qmd
+            - first-aid/mental-distress/acute-grief.qmd
+            - first-aid/mental-distress/anxiety-and-panic.qmd
+    - symptoms-and-diseases/conditions.qmd
+    - medicines-and-devices/medicines-and-devices.qmd
+    - medical-visits-and-tests/visits-and-tests.qmd
+
+bibliography: references.bib
+
+sidebar:
+  collapse-level: 2
+
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    html-math-method: mathml
+    theme:
+      light: minty
+      dark: darkly
+    grid:
+      sidebar-width: 350px
+    csl: china-national-standard-gb-t-7714-2025-numeric.csl
+    reference-section-title: "文章参考文献"
+    link-citations: true
+  pdf:
+    documentclass: scrreprt
+  typst:
+    papersize: a4
+    mainfont: "Microsoft YaHei"
+    toc-depth: 2

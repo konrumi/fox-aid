@@ -1,0 +1,244 @@
+# 手卫生
+
+## TL;DR
+
+> 🦊💬 **提示**
+>
+> 　手在日常生活中的使用频次较高，也容易接触各种污染表面，从而携带病菌。被污染的手如果再次接触其他表面，则可能传播污染；如果触碰眼、口等黏膜，则可能造成自身被感染。
+>
+> 　目前，保持良好的手卫生在传染病控制方面的重要性已是多方的共识。但是如何让公众和医务人员在工作和生活中也能做到良好实践，确是一项有挑战的工作。因此，WHO 与 IFRC 都对手卫生这一主题给出了详细的指导意见。
+
+------------------------------------------------------------------------
+
+## 关键行动
+
+　使用肥皂和水洗手。
+
+## 引言
+
+　良好的手卫生是防止可能致病的微生物传播的一项至关重要的措施。全球洗手伙伴关系（Global Handwashing Partnership）估计，不充分的手卫生每年造成近 30 万人死亡，其中大多数为 5 岁以下儿童（Tharaldson & Moore, 2018）。急救人员必须保持良好的手卫生，以防止病原微生物传播，并降低自身感染或将感染传播给他人的可能性。在传染病大流行期间，建议更频繁地洗手。
+
+## 指南
+
+> 🦊💬 **提示**
+>
+> 　IFRC 制订指南时，在“指南”与“良好实践要点”部分，综合权衡证据质量、获益、危害、风险、偏好及情境因素，将推荐意见分为了强推荐（`**`）、弱推荐（`*`）和良好实践要点（`GPP`）三个级别。
+>
+> • 强推荐（`**`）：获益显著大于危害。
+>
+> • 弱推荐（`*`）：获益与风险及负担大致相当，或者获益和风险的大小存在明显不确定性。
+>
+> • 良好实践要点（`GPP`）：依据包括常识、良好实践、低质量或极低质量的证据、专家意见等。
+
+- 应使用肥皂和水洗手。`**`
+- 为达到最佳效果，可使用乙醇体积分数至少为 70% 或其他醇类体积分数至少为 60% 的含醇手消毒凝胶进行手卫生。`*`
+- 开展手卫生教育并提供肥皂和水，可能提高医务人员以及包括学校在内的社区人群的手卫生依从性。`*`
+
+## 良好实践要点
+
+- 急救人员应在为患病或受伤者实施急救前后洗手。如果紧急情况下没有机会洗手，不应因此延误急救。
+- 至少还应在以下关键时刻洗手：
+  - 如厕或更换尿布后；
+  - 准备食物前、过程中及之后；
+  - 进食前；
+  - 擤鼻涕或擦鼻子后；
+  - 咳嗽或打喷嚏后；
+  - 接触动物、动物饲料或动物排泄物后；
+  - 手部有肉眼可见的污物时。
+- 最理想的条件是能够获得清洁的流动水和肥皂。任何种类的肥皂均可。
+- 洗手应持续至少 20 秒，并清洁手、手指和指甲的所有部位。首先用水充分润湿这些部位，然后涂上肥皂，反复揉搓，使泡沫覆盖手部所有区域。
+- 洗手后，应冲洗双手，并用干净的毛巾擦干。
+- 如果使用任何类型的手消毒凝胶（含醇、含乙醇或不含醇），用量应足以完全覆盖双手和手指，并持续揉搓至干燥，通常至少需要 30 秒。
+- 如果洗手后需要佩戴手套，可每日两次使用不会损害手套材质完整性的护手乳，以尽量减轻皮肤刺激。
+- 指甲应保持短而整齐。
+- 在双手持续受到遮护的情况下（例如使用手套或香蕉叶），安全、正确地处置敷料、绷带、锐器、手套和污染衣物。处置后立即洗手。
+- 没有肥皂时，可用灰烬作为清洁双手的替代品
+
+> 🦊💬 **提示**
+>
+> ▶ **微生物与病原微生物**
+>
+> 　微生物（microorganism）泛指那些体型微小、肉眼难以观察、需借助光学或电子显微镜才能观察到的生物体。微生物在自然界中广泛存在，包括真菌、细菌、病毒等多种类型。微生物对自然生态来说是必不可少的，很多种类的微生物对人类、动物、植物是有益的。然而，少数微生物具有致病性，能引起人类、动物、植物的感染性疾病。这类微生物被称为病原微生物（pathogenic microorganisms）。
+>
+> 　手卫生的关键就是将手部的污垢和病原微生物有效去除，或使其失活。
+>
+> ▶ **常用手卫生用品**
+>
+> ▹ **肥皂**
+>
+> 　肥皂配合清水冲洗是最常用，也是推荐强度最高的手卫生措施。肥皂中的表面活性剂分子能帮助皮脂、污垢和有机物从皮肤表面脱离，失去附着；水的冲洗则可以将污物带走。某些病毒（例如流感病毒[@kawahara2022-hemagglutinin]、部分冠状病毒[@yamamoto2026-sars-cov-2-surfactants]）和细菌(例如金黄色葡萄球菌[@kawahara2019-fatty-acid-potassium])对肥皂的部分成分敏感，但冲洗的作用仍占主导地位（图 1）。
+>
+> 　一项关于用清水或肥皂洗手对双手细菌污染的影响的研究（Burton M 等, 2011）显示，主要由肠球菌和肠杆菌属细菌构成的潜在粪源性细菌，检出率从未洗手时的 44% 降到仅用水洗手后的 23%，用普通肥皂和水洗手后进一步降到 8%[@burton2011-handwashing]。
+
+![图 1：某款肥皂产品对除菌作用的宣传表述，其中占主导的机制是“洗去”。](images/soap-demo.jpg){.lightbox fig-alt="肥皂对除菌的作用主要以洗去为主。"}
+
+> ▹ **含醇消毒剂**
+>
+> 　在户外等难以获得流动水的场景，也可以使用含醇消毒凝胶（图 2）。
+>
+> 　含醇消毒剂可以通过使蛋白质变性、损伤脂质膜来发挥作用。对于细菌，醇类可使酶和结构蛋白失去正常功能，也可增加细胞膜通透性，使胞内成分外漏[@gerba2024-microbicide-mechanisms]。有水存在的情况下，蛋白质变性更快，因此无水乙醇的杀菌效果不如乙醇与水的混合物[@cdc2023-chemical-disinfectants]。对于病毒，含醇消毒剂主要损伤有包膜病毒的蛋白质包膜及蛋白或无包膜病毒的蛋白质衣壳[@gerba2024-microbicide-mechanisms]。而甲型肝炎病毒、脊髓灰质炎病毒[@kampf2018-ethanol-hand-disinfection]、人肠道病毒 71 型(HEV71)等对含醇消毒剂则相对比较耐受。
+>
+> 　需要注意的是，含醇消毒剂只能作为特殊场景下的选择，而不应当成肥皂水和清洗的的替代。在一项关于含醇消毒剂对病毒有效性的研究中发现，乙醇制剂对鼠诺如病毒有足够活性[@kampf2018-ethanol-hand-disinfection]。另一项对比洗手与使用含醇制剂对减少病毒污染效果的研究发现，肥皂和流水洗手更有效地减少指腹上的诺如病毒污染。作者认为可能是由于揉搓步骤以及水的冲洗作用和/或用纸巾干燥的效果[@tuladhar2015-finger-pad-handwashing]。
+
+![图 2：某款使用乙醇和正丙醇的手消毒凝胶。](images/alcohol-hand-disinfection.jpg){.lightbox fig-alt="某款使用乙醇及正丙醇的消毒凝胶"}
+
+> ▹ **非含醇消毒剂**
+>
+> 　除醇类外，也有手消毒剂使用其他有效成分，如葡萄糖酸氯己定（CHG）、苯扎氯铵（BAK / BZK）等（图 3）。
+>
+> 　氯己定被广泛应用于洗手产品和口腔护理产品中，同时也用作消毒剂和防腐剂。其优势是具有广谱效力、对皮肤持久吸附性以及低刺激性。但其对于非包膜病毒（例如轮状病毒、甲型肝炎病毒或脊髓灰质炎病毒）的活性有限[@mcdonnell1999-antiseptics-disinfectants]。
+>
+> 　苯扎氯铵属于季铵盐类化合物（QACs），常被用于皮肤、物品表面防腐、消毒。季铵盐类化合物的耐受性相对较好，但被认为对革兰阴性菌的活性较弱[@who2009-hand-hygiene-preparations]。
+
+![图 3：非含醇的消毒防腐用品。](images/non-alcohol-disinfection.jpg){.lightbox fig-alt="非含醇的消毒防腐用品"}
+
+> ▶ **WHO 对于手消毒的建议**
+>
+> 　为有效清洁双手，建议先用水湿润双手，取足量肥皂，使其能够覆盖双手的所有表面。用力揉搓双手，直至肥皂充分覆盖双手的所有表面。用水冲净双手，再用一次性擦手巾彻底擦干。最后用擦手巾关上水龙头。使用醇类手消毒剂（ABHR）时，取一掌心的用量，以足以覆盖双手所有表面为准。将消毒剂涂遍双手，揉搓至干燥（图 4）[@who-unicef2025-community-hand-hygiene]。
+
+![图 4：社区环境中有效实施手卫生的方法。（WHO）](images/hand-hygiene-in-community-settings.png){.lightbox fig-alt="社区环境中有效实施手卫生的方法"}
+
+> 　具体操作层面，WHO 给出了如下建议：
+>
+> • 使用醇类手消毒剂：取一掌心量的醇类手消毒剂，涂遍双手的所有表面，揉搓至干燥（图 5）。
+>
+> • 用肥皂和水洗手：先用水湿润双手，再取足量肥皂，涂遍双手的所有表面。用水冲净双手，并用一次性擦手巾彻底擦干。尽可能使用清洁的流动水。避免使用热水，因为反复接触热水可能增加皮炎风险。
+>
+> • 用擦手巾关上水龙头：采用可避免双手再次受到污染的方法彻底擦干双手。擦手巾仅供一人使用一次（图 6）。
+>
+> • 肥皂的剂型：可使用液体皂、块状皂、片状皂或粉状皂。使用块状皂时，应选用小块肥皂，并将其置于便于排水的皂架上，使肥皂保持干燥。
+
+![图 5：醇类手消毒剂的使用方法。（WHO）](images/hand-hygiene-technique-with-alcohol-based-formulation.png){.lightbox fig-alt="醇类手消毒剂的使用方法"}
+
+![图 6：用肥皂和水洗手的方法。（WHO）](images/hand-hygiene-technique-with-soap-and-water.png){.lightbox fig-alt="用肥皂和水洗手的方法"}
+
+> 　我国在手卫生宣传方面主要推广的是“七步洗手法”，在上述方法的最后一步，增加了对手腕的清洁。
+>
+> 　七步洗手法的口诀是“**内、外、夹、弓、大、立、腕**”，具体为如下几步：
+>
+> • 内：洗手掌。掌心相对，手指并拢相互揉搓。
+>
+> • 外：洗手背及背侧指缝。手指交叉，掌心对手背沿指缝相互揉搓，双手交换进行。
+>
+> • 夹：洗掌侧指缝。手指交叉，掌心相对，沿指缝相互揉搓。
+>
+> • 弓：洗指背。弯曲手指使关节在另一手掌心旋转揉搓，双手交换进行。
+>
+> • 大：洗拇指。一手握住另一手大拇指旋转揉搓，双手交换进行。
+>
+> • 立：洗指尖。将五个手指尖并拢放在另一手掌心旋转揉搓，双手交换进行。
+>
+> • 腕：洗手腕。一手握住另一手的手腕部揉搓，双手交替进行。
+
+## 教育考虑因素
+
+### 情境考虑因素
+
+- 世界上许多地区可能无法获得肥皂、清洁用水、手消毒剂或其他手卫生用品（Tharaldson & Moore, 2018）。可讨论使用灰烬或其他免冲洗方法清洁双手（Munn 等, 2020；Paludan-Müller 等, 2020）。
+- 在以社区为基础的学习中，手卫生策略可能有效，特别是与环境卫生项目相结合时（De Buck 等, 2017）。
+- 在流行病或大流行期间，勤洗手对于遏制病毒或细菌传播至关重要。与学习者讨论如何在其所处情境中以最佳方式普及和落实这一做法，以及需要考虑哪些障碍和挑战。
+- 由于父母、照护者和社区卫生工作者在家庭中与家人接触密切且具有影响力，因此他们是本主题的重要学习对象。
+
+> 译注：流行病（epidemic）主要指某疾病在特定时间、地区和人群中，疾病发生水平明显较高的情况（例如流感流行）；大流行（pandemic）指流行病的大范围爆发，通常已扩展到多个国家或大洲，可能波及大量人口（例如新冠大流行）。
+
+　为了在急救教育之外进一步推广洗手这一有益健康的行为：
+
+- 考虑设计具有激励作用的洗手信息和活动，使洗手对幼儿更具吸引力（J. Watson 等, 2019）。在目标群体中测试这些信息，以提高促成行为改变的可能性。载有相关信息的海报和贴纸也可能有效（Appiah-Brempong 等, 2018）。
+- 在学校开展洗手的宣传和相关活动可能有效。可考虑采用结伴学习，以促进持续性和文化转变，并提高儿童的自我效能感（Appiah-Brempong 等, 2018）。
+- 在每个社区中，儿童都是推动行为改变最有效的群体。应制定学校教育项目，让儿童接受教育，并能够在家中与他人分享相关信息和内容。
+
+### 教学引导提示
+
+- 鼓励学习者在急救课程开始时洗手并使用手消毒剂。这既体现了良好实践，也是开启本主题讨论的好方法。
+- 条件适宜时，鼓励学习者每次参加实操课程都洗手——付诸行动，而不只是口头讨论。
+- 强调手卫生作为预防感染传播有效方法的重要性。
+- 讨论急救包中应配备哪些手卫生用品。急救包应配备乙醇含量达到或超过 70% 的产品，或其他醇类含量达到或超过 60% 的产品（例如正丙醇、异丙醇）。如果因具体情境而使用不含醇的手消毒剂，则其必须含有聚合物类杀生物剂和灭病毒剂。
+
+### 教学引导工具
+
+- 让学习者制作海报等视觉提示，以促进良好的卫生实践。
+- 使用歌曲或歌谣，帮助人们感受 20 秒有多长。
+- 确定适合张贴手卫生宣传海报和放置其他宣传媒介的位置，例如卫生间（Hamilton, 2019）。
+- 使用视频展示正确洗手如何通过洗去病毒和细菌来保护人们的安全。可在网上查找视频，也可使用智能手机以当地语言制作视频。
+
+## 科学依据
+
+### 系统综述
+
+　我们参考了五篇系统综述作为本主题的科学依据。
+
+#### 手卫生干预
+
+　Jefferson 等（2020）完成的一篇 Cochrane 系统综述中，有 7 项研究、共 44,129 名参与者提供了中等确定性证据，表明手卫生可能有助于减少发生急性呼吸道感染的人数。对于定义更严格的结果——流感样疾病（10 项研究）和实验室确诊流感（8 项研究），低确定性证据提示手卫生可能几乎没有或完全没有影响。将全部 16 项研究合并分析，以急性呼吸道感染、流感样疾病或实验室确诊流感构成的复合结果为指标时，低确定性证据显示手卫生可能有益，可使呼吸道疾病相对减少 11%。仅有少数研究测量并报告了不良影响，其中提到使用手消毒剂者出现皮肤刺激。
+
+#### 含醇制剂
+
+　一篇有关在医院中将含醇制剂用于手卫生的系统综述（Picheansathian, 2004）纳入了 26 项考察其减少微生物效果的研究，以及 14 项考察不良事件（皮肤问题）的研究。综上研究表明，与普通肥皂或其他消毒剂配合水洗手相比，含醇速干手消毒剂能够更有效地清除医务人员手上的细菌、病毒、真菌和多重耐药微生物。在相同浓度下，常用醇类中正丙醇的效果最佳，乙醇的效果最弱。26 项研究中有 6 项考察了不同浓度的含醇制剂，结果显示，90% 异丙醇的抗微生物活性与 60% 正丙醇相当。乙醇含量至少为 70% 时，乙醇制剂的效果最佳。在皮肤刺激方面，含醇制剂对皮肤的刺激小于肥皂和水或其他消毒清洁剂；但是，频繁使用醇类制剂会使皮肤干燥。
+
+#### 使用灰烬清洁双手
+
+　Paludan-Müller 等（2020）开展的 Cochrane 系统综述探讨了使用灰烬清洁双手的问题。该综述尚不能确定，与使用肥皂或其他常见材料相比，使用灰烬清洁双手能否有效减少病毒或细菌感染的传播，也不能确定其是否会造成危害。研究显示，在没有肥皂和水可供洗手时，使用灰烬可有效去除某些类型的细菌。
+
+#### 教育干预
+
+　Gould 等（2017）开展的 Cochrane 系统综述认为，支持对医务人员开展手卫生教育能够使呼吸道疾病暴发、需住院治疗的耐甲氧西林金黄色葡萄球菌（MRSA）感染、新获得 MRSA、原发性血流感染和 MRSA 定植等事件发生的统计学显著减少的证据有限。此外，现有研究未能证实MRSA 检出、MRSA 感染数量、医疗相关感染持续时间和 MRSA 定植出现统计学显著减少。
+
+#### 推广方法
+
+　De Buck 等（2017）开展的 Campbell 系统综述探讨了各种推广方法及其在改变洗手和环境卫生行为方面的效果。
+
+### 非系统综述
+
+　一项队列研究显示，对于食品处理人员，指甲卫生的最佳实践包括保持指甲短而整齐，并在洗手时使用肥皂和指甲刷刷洗指甲（Lin 等, 2003）。
+
+　White 等（2003）在大学宿舍开展了一项非随机研究。研究表明，提高人们对手卫生重要性的认识，可增加洗手和使用含醇手消毒凝胶的频率，从而使手卫生实践总体得到改善。
+
+　Montville 等（2002）利用文献数据完成了一项风险评估，并发现含抗微生物成分（具体为葡萄糖酸氯己定，CHG）的肥皂比普通肥皂更有效。热风干手可能增加手部的细菌污染量，而使用纸巾擦干则可使污染略有减少。含醇与不含醇手消毒剂的效果差异很小。佩戴戒指会使洗手效果略有下降。
+
+　伯明翰大学的一项研究显示，在关键时刻频繁且正确洗手的依从性较高的国家，COVID-19 暴露水平较低，两者存在相关性（Pogrebna & Kharlamov, 2020）。
+
+### 教育综述
+
+　本综述的见解来自全球洗手伙伴关系（2018）发布的《2017 年洗手状况》报告。该综述强调，低收入和中等收入国家家庭在获得洗手用水和肥皂方面存在差距，这是疾病传播的一个重要途径。对 51 个低收入和中等收入国家的分析显示，洗手处备有肥皂的家庭比例差异很大（例如，埃塞俄比亚低于 0.1%，而伊拉克为 91.5%）。几乎在每个国家，较富裕家庭备有肥皂的可能性都高于较贫困家庭。据报告，农村医疗卫生机构的水、肥皂和干手材料供应率也较低。城市居民获得洗手设施的机会多于农村居民；在许多国家，农村地区获得此类设施的比例接近于零。
+
+　该报告还大量参考了一篇综合性的 Campbell 系统综述（De Buck 等, 2017），该综述探讨了各种推广方法及其在改变洗手和环境卫生行为方面的效果。综述发现，以社区为基础的方法在促进洗手和环境卫生方面，似乎比社会营销方法、环境与个人卫生信息宣传以及基于心理社会理论要素的方法更有效。将个人卫生与环境卫生措施相结合的项目往往比单独采用任一类措施产生更大影响。研究表明，包含环境卫生措施的社区干预能够增加人们在关键时刻洗手和使用厕所的行为，促进粪便的安全处置，并减少露天排便。
+
+　《2017 年全球洗手状况》综述所引用的研究包括 Appiah-Brempong 等（2017）为学校设计手卫生干预框架的一项研究。该研究认为，自我效能感与强化行为提示，可能有助于弥合学校洗手行为中的从意愿到行为的间隙。研究者得出结论，由同伴主导的教育活动是提高自我效能感的一项很有前景的策略，而海报和贴纸等行动提示可以促使人们采取正确的手卫生实践。
+
+　在《全球洗手状况》综述关于识别某些情境下所面临障碍的研究中，包含 Odu 等（2017）的一项研究。该研究显示，在尼日利亚的母亲、照护者和学龄儿童中，是否能够使用具备可靠水源和肥皂的洗手设施会影响洗手实践。即使照护者具备充分的洗手知识并持积极态度，这些基础设施方面的不足仍可能成为正确实施手卫生的障碍。
+
+　Watson 等（2019）研究了伊拉克库尔德斯坦地区一处境内流离失所者营地中儿童的手卫生情况。研究人员在一次简短、有趣且互动性强的家庭活动中，向干预组家庭的儿童发放内嵌玩具的透明肥皂，并且仅传达少量与健康无关的信息。对照组则在一次简短、标准、以健康为基础的卫生宣传活动中获得普通肥皂。4 周后，通过与对照组儿童进行比较发现，干预组儿童在关键洗手时机使用肥皂洗手的可能性，高于反事实情形（即未实施干预时）的预期水平。
+
+　一篇 Cochrane 系统综述（Munn 等, 2020）评估了免冲洗手卫生措施与不洗手、使用肥皂和水的常规洗手或其他手卫生策略相比，在减少学龄前儿童和学龄儿童因病缺勤方面的效果。该综述发现，免冲洗手卫生方案对因病缺勤具有幅度较小但可能有益的作用。然而，支持这一结论的证据确定性为低或极低。
+
+------------------------------------------------------------------------
+
+## 指南参考文献
+
+1. Tharaldson, J., , Moore, C.,. (2018). The global state of handwashing in 2017: An annual research summary; The Global Handwashing Partnership. https://globalhandwashing.org/wp-content/uploads/2018/05/The-State-of-Handwashing-in-2017_Final_tc.pdf
+
+2. Munn, Z., Tufanaru, C., Lockwood, C., Stern, C., McAneney, H., & Barker, T. H. (2020). Rinse-free hand wash for reducing absenteeism among preschool and school children. Cochrane Database of Systematic Reviews, 4(4), CD012566. https://doi.org/10.1002/14651858.cd012566.pub2
+
+3. Paludan-Müller, A. S., Boesen, K., Klerings, I., Jørgensen, K. J., & Munkholm, K. (2020). Hand cleaning with ash for reducing the spread of viral and bacterial infections: A rapid review. Cochrane Database of Systematic Reviews, 4(4), CD013597. https://doi.org/10.1002/14651858.cd013571
+
+4. De Buck, E., Van Remoortel, H., Hannes, K., Govender, T., Naidoo, S., Avau, B., Veegaete, A. V., Musekiwa, A., Lutje, V., Cargo, M., Mosler, H. J., Vandekerckhove, P., & Young, T. (2017). Approaches to promote handwashing and sanitation behaviour change in low‐ and middle‐income countries: A mixed method systematic review. Campbell Systematic Reviews, 13(1), 1-447. https://doi.org/10.4073/csr.2017.7
+
+5. Watson, J., Dreibelbis, R., Aunger, R., Deola, C., King, K., Long, S., Chase, R. P., & Cumming, O. (2019). Child's play: Harnessing play and curiosity motives to improve child handwashing in a humanitarian setting. International Journal of Hygiene and Environmental Health, 222(2), 177-182. https://doi.org/10.1016/j.ijheh.2018.09.002
+
+6. Appiah-Brempong, E., Harris, M. J., Newton, S., & Gulis, G. (2018). A framework for designing hand hygiene educational interventions in schools. International Journal of Public Health, 63(2), 251-259. https://doi.org/10.1007/s00038-017-1066-2
+
+7. Jefferson, T., Del Mar, C. B., Dooley, L., Ferroni, E., Al-Ansary, L. A., Bawazeer, G. A., van Driel, M. L., Jones, M. A., Thorning, S., Beller, E. M., Clark, J., Hoffmann, T. C., Glasziou, P. P., & Conly, J. M. (2020). Physical interventions to interrupt or reduce the spread of respiratory viruses. Cochrane Database of Systematic Reviews, 11(11), CD006207. https://doi.org/10.1002/14651858.cd006207.pub5
+
+8. Picheansathian, W. (2004). A systematic review on the effectiveness of alcohol‐based solutions for hand hygiene. International Journal of Nursing Practice, 10(1), 3-9. https://doi.org/10.1111/j.1440-172x.2003.00457.x
+
+9. Gould, D. J., Moralejo, D., Drey, N., Chudleigh, J. H., & Taljaard, M. (2017). Interventions to improve hand hygiene compliance in patient care. Cochrane Database of Systematic Reviews, 2017(9), CD005186. https://doi.org/10.1002/14651858.cd005186.pub4
+
+10. Lin, C.-M., Wu, F.-M., Kim, H.-K., Doyle, M. P., Michaels, B. S., & Williams, L. K. (2003). A comparison of hand washing techniques to remove Escherichia coli and caliciviruses under natural or artificial fingernails. Journal of Food Protection, 66(12), 2296-2301. https://doi.org/10.4315/0362-028x-66.12.2296
+
+11. White, C., Kolble, R., Carlson, R., Lipson, N., Dolan, M., Ali, Y., & Cline, M. (2003). The effect of hand hygiene on illness rate among students in university residence halls. American Journal of Infection Control, 31(6), 364-370. https://doi.org/10.1016/s0196-6553(03)00041-5
+
+12. Montville, R., Chen, Y., & Schaffner, D. W. (2002). Risk assessment of hand washing efficacy using literature and experimental data. International Journal of Food Microbiology, 73(2-3), 305-313. https://doi.org/10.1016/s0168-1605(01)00666-3
+
+13. Pogrebna, G., & Kharlamov, A. (2020). The impact of cross-cultural differences in handwashing patterns on the COVID-19 outbreak magnitude. Regulation and Governance, 10, 1-8. https://doi.org/10.13140/RG.2.2.23764.96649
+
+14. Odu, O., Emmanuel, E., Amu, E., Deji, S., Dada, S., & Marcus, O. (2017). Practice of effective hand washing and associated factors among caregivers of infants attending infant welfare clinics in Ado-Ekiti, Ekiti State, Nigeria. Journal of Advances in Medicine and Medical Research, 19(11), 1-8. https://doi.org/10.9734/bjmmr/2017/31836

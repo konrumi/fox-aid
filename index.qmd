@@ -1,0 +1,8 @@
+# 前言 {.unnumbered}
+
+Fox Aid 是面向公众的医药健康指南，帮助读者学习急救、了解常见健康问题，并为用药和就医做好准备。
+
+- [急救与初步处置](first-aid/overview.qmd)。突发伤病时先做什么？
+- [常见症状与疾病](symptoms-and-diseases/conditions.qmd)。遇到这个症状或疾病，该了解什么？
+- [常用药物与器械](medicines-and-devices/medicines-and-devices.qmd)。常用药物和器械怎么用？
+- [就医与检查](medical-visits-and-tests/visits-and-tests.qmd)。怎样准备就诊、检查和复诊？

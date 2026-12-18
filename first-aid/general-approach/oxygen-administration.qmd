@@ -1,0 +1,296 @@
+# 给氧
+
+## TL;DR
+
+> 🦊💬 **提示**
+>
+> 　给氧操作比较复杂，并且依赖监测和输氧等设备，也需要急救员的相关技能。同时，对于大部分情境来说，现有指南和研究对于给氧是否存在获益的证据等级皆较低，部分研究甚至存在偏倚。因此，本章节指导意义主要针对部分明确可能需要给氧的情境（例如潜水、高原活动等），亦或院前急救的场景。
+>
+> 　此外，依据现行的其他指南，对给氧相关的设备和操作进行简单介绍，仅作为信息补充，供大家了解，不应作为临床决策的证据。
+
+------------------------------------------------------------------------
+
+## 关键行动
+
+　 如果接受过专门培训，应在下述情况下给予补充氧气，直至获得紧急医疗救助。
+
+## 引言
+
+　尽管尚无证据证明给氧的总体有效性，但通常认为，对患有严重疾病或遭受严重损伤者给予氧气是可接受的做法。给予补充氧气并非常规急救步骤，因为许多紧急情况并不会导致患者缺氧。此外，给氧可能使机体（进而使血液）摄入过多氧气，从而对患者有害。不过，在特定情况下，给氧可能有益，但应由接受过专门培训的急救员实施。
+
+## 指南
+
+- 急救员不应对疑似卒中的成人给予补充氧气，除非急救员接受过相关培训并确认患者存在缺氧。`*`
+- 如果急救员接受过相关培训且现场备有氧气：
+  - 如果确认胸痛患者存在低氧，可以给予氧气。`*`
+  - 对发生溺水且呼吸困难或呼吸窘迫的患者，可以给予氧气，直至能够测量动脉血氧饱和度或动脉血氧分压。`*`
+  - 可以对心脏骤停患者在心肺复苏期间给予氧气，但给氧不应延误心肺复苏。`*`
+
+> `**`：强推荐，`*`：弱推荐
+
+## 良好实践要点
+
+- 在院外环境中，通常应避免对伴有呼吸困难的慢性阻塞性肺疾病患者给予高流量氧气；但如存在危及生命的低氧血症（血氧饱和度 \<88%），则不应限制高流量氧气的使用。
+- 对溺水者进行复苏时，如有条件可以给予补充氧气，但不应因此延误心肺复苏，包括按需开放气道、实施人工呼吸和胸外按压。
+- 如有条件，接受过培训的施救者应在成人和儿童院前复苏期间使用尽可能高的氧浓度。
+- 在获得紧急医疗救助之前，可考虑对下列患者给予补充氧气：
+  - 一氧化碳暴露后；
+  - 出现减压性疾病（decompression illness，DCI）（例如水肺潜水员）；
+  - 出现呼吸困难；
+  - 出现严重低氧（SpO₂ ≤94%）。
+- 如果急救人员接受过经皮脉搏血氧测定培训，并配有适当的测量设备，最好逐步调减补充给氧量，使血氧饱和度维持在 94%（海平面条件下）。
+- 接受过给氧培训的急救员为急性呼吸困难且明确患有慢性阻塞性肺疾病的患者给氧时，建议使用脉搏血氧测定，并滴定给氧，使血氧饱和度维持在 88%\~92%。
+- 在急救评估中使用脉搏血氧仪，不应取代体格评估，也不应使体格评估居于次要地位。
+
+> 🦊💬 **提示**
+>
+> 　英国胸科学会（British Thoracic Society, BTS）关于救护车、社区及院前急救用氧指南中，建议对于急诊患者的氧疗目标是达到正常或接近正常的血氧饱和度。多数患者的建议目标血氧饱和度为 94%\~98%。有高碳酸血症性呼吸衰竭风险的患者应采用较低的目标范围，通常为 88%\~92%。心脏骤停或正在复苏等危重病情，采用非再吸入型面罩（即储氧面罩（reservoir mask））进行初始氧疗。对于病因尚未明确的急性低氧血症或其他引起患者出现低氧血症的情况，初始氧疗首选鼻导管进行中等浓度氧疗。对于心肌梗死和急性冠状动脉综合征、脑卒中等病症，则需密切监测，仅在出现低氧血症时才考虑使用鼻导管或简易面罩实施氧疗[@odriscoll2017-bts-oxygen-guideline]。
+>
+> ▶ **常用输氧装置**
+>
+> 　不同输氧装置有着不同的优缺点和使用方法（图 1），每分钟输氧量和氧气浓度范围也不同（表 1）。
+
+| 输氧装置         | 输氧量（L/min） | 氧气浓度（％） |
+|------------------|-----------------|----------------|
+| 鼻导管           | 1\~6            | 24\~44         |
+| 简易面罩         | 6\~10           | 35\~60         |
+| 部分再吸入型面罩 | 6\~10           | 35\~60         |
+| 非再吸入型面罩   | 10\~15          | 80\~95         |
+| 文丘里面罩       | 4\~8            | 24\~50         |
+
+: 表 1：常用输氧装置。
+
+> 　▹ **鼻导管(nasal cannula)**
+>
+> 　鼻导管通过放置于鼻腔的两个塑料塞输送氧气，患者对鼻导管的耐受性通常较好。鼻导管给氧时，患者依旧可以靠口腔呼吸，且传统鼻导管最高只能提供 6 L/min 左右的输氧量，不能输送高浓度的氧气。因此，鼻导管的使用仅限于能够从低浓度输氧中获益的患者。
+>
+> 　还有一种经由鼻导管输氧的高流量加温湿化氧气治疗（heated humidified high-flow therapy）方法，通过设备将气体加热至体温水平，并湿化到理想的人体饱和蒸气压，避免了气体导致患者鼻粘膜的干燥与刺激。高流量加温湿化氧气治疗的氧气流量可达 50\~60 L/min，90\~100% 的氧气浓度，远高于传统的鼻导管输氧。
+>
+> 　▹ **简易面罩（simple face mask）**
+>
+> 　简易面罩是一种适用于患者面部的透明、柔软的面罩，面罩上有用于氧气与大气气体混合、同时允许患者呼出气体逃逸的小孔。流速低于 6 L/min 时，面 罩中会有二氧化碳蓄积，流速超过 lO L/min 不会提高氧气浓度，因此流量应控制在这个范围内。
+>
+> 　▹ **部分再吸入型面罩（partial rebreather mask）**
+>
+> 　部分再吸入型面罩配有一个储氧袋以增加储气容积，来自解剖无效腔、未参与气体交换的含氧呼出气体会进入储氧袋。在氧气供应有限、需要节省用氧的情况下，这一点尤为有用。同时允许部分患者呼出的气体进入储氧袋并重复使用，其余气体则逃逸到大气中。
+>
+> 　▹ **非再吸入型面罩（non-rebreather mask）**
+>
+> 　非重复呼吸面罩在部分重复呼吸面罩的基础上增设了阀门，使气体单向流动。面罩侧孔的单向活瓣可阻止环境空气吸入，面罩与储氧袋之间的阀门可阻止呼出气体进入储氧袋。当新鲜气体流量为 12\~15 L/min 时，非重复呼吸面罩无需气管插管即可提供 90%\~100% 的吸入氧浓度。
+>
+> 　▹ **文丘里面罩（Venturi mask）**
+>
+> 　文丘里面罩一般被诠释为利用文丘里效应工作，实际上主要利用的是空气卷吸效应。流动层与静止层之间的黏性剪切力会将原本静止的流体带入流动气流中。文丘里面罩的主要有点是可以精确调节吸入氧浓度，通过以颜色标记的射流孔连接在面罩上，不同颜色代表的流速不同，以此输送不同浓度的氧气。
+
+![图 1：常用输氧装置。](images/masks.jpg){.lightbox fig-alt="常用输氧装置"}
+
+## 教育考虑因素
+
+### 情境考虑因素
+
+- 当地法律、法规和程序，包括责任保护规定，可能决定急救员能否对患病者或受伤者给予补充氧气。
+- 课程设计者可能需要根据本地区可获得的教学条件（例如设备的可及性），调整本主题的实施方式。
+
+### 学习者考虑因素
+
+- 给氧通常不被视为常规急救内容，但在某些情况下，部分学习者适合学习这一内容。
+- 对某些学习者而言，能否实施给氧取决于其工作类型或所参与的活动。例如，偏远地区救援队可能无法携带用于给予补充氧气的笨重设备，因此使用本主题内容的可能性较低。
+- 使用脉搏血氧仪评估急性疾病或损伤的急救员，应熟练掌握其使用方法，并了解其局限性，包括可能导致读数不准确或不可靠的设备因素、环境因素和患者特异性因素。
+
+### 教学引导提示与工具
+
+- 强调了解设备后勤方面的重要性，包括如何维护和存放设备，以及如何保养压缩气体钢瓶。学习者还应了解并遵守当地法规要求的各项检测和检查规定。
+- 强调给氧设备可能引发火灾，因此学习者在使用时必须格外谨慎。对于需要使用此类设备的学习者，必须完成必要的设备使用培训。
+- 脉搏血氧测定所得的血氧饱和度读数往往是判断是否需要给氧的依据。因此，学习者可能需要接受脉搏血氧仪使用方面的额外培训。
+- 安排时间让学习者练习使用各种给氧装置，例如鼻导管、简易面罩或部分再吸入型面罩。
+- 设计情景练习，评估学习者判断何时应给氧、给氧可能带来的益处、如何安全给氧以及如何妥善存放设备的能力。
+
+## 科学基础
+
+　传统上，补充氧气一直被主张是对多种病症有益的治疗措施，但近期证据提示，在某些特定场景下，过度给氧可能会对某些特定的患者群体造成伤害，例如疑似心肌梗死的患者。鉴于急救情境中可能需要给予补充氧气，急救员必须同时了解其潜在风险和益处。
+
+### 补充氧气与慢性阻塞性肺疾病
+
+　国际复苏联络委员会（ILCOR）急救工作组以 2015 年一项关于急救员给予补充氧气的系统综述为起点，启动了持续证据评价流程（Singletary 等，2015）。该综述基于一项观察性研究，就生存率和治疗终点（死亡、需要辅助通气及呼吸衰竭的复合终点）等关键结局获得了极低确定性证据；研究显示，补充氧气对慢性阻塞性肺疾病（COPD）急性加重并无益处。
+
+　在气短方面，一项纳入伴呼吸困难和低氧血症的终末期癌症患者的随机对照试验提供了极低确定性证据，提示补充氧气有益。三项随机对照试验提供的中等确定性证据表明，补充氧气可改善血氧饱和度。然而，一项荟萃分析和四项随机对照试验提供的低确定性证据显示，对于无低氧血症的晚期癌症患者，补充氧气对缓解气短并无益处。在减压伤方面，一项观察性研究提供的极低确定性证据提示，在急救环境中给予补充氧气可能有益。
+
+　自 2015 年综述发表以来，本主题一直未得到广泛更新。为弥补这一空白，ILCOR 急救工作组于 2022 年开展了一项范围综述，用于制定 2023 年《科学共识及治疗建议》（CoSTR）（Macneil 等，2022）。尽管没有新文章直接回答综述问题，但仍发现了一些相关结果。Austin 等（2010）开展的一项整群随机试验比较了由紧急医疗服务（EMS）人员救治的 COPD 急性加重患者接受高流量氧气（8\~10 L/min）与滴定给氧（目标血氧饱和度为 88%\~92%）的效果。研究报告显示，滴定给氧组的死亡率较低。
+
+　Kopsaftis 等（2020）开展的一项 Cochrane 系统综述纳入了一项研究，研究对象为 214 名在送往医院途中由急救人员救治的 COPD 急性加重成人患者。通过鼻导管实施滴定给氧，使动脉血氧饱和度达到 88%\~92%，可降低院前和院内死亡率；滴定给氧组有 2 例死亡，高流量给氧组有 11 例死亡。研究未报告其他不良事件。然而，由于该综述仅纳入一项研究且死亡例数较少，对两种治疗间所观察到差异的可信度仍然较低，证据确定性也较低。
+
+### 补充氧气与心脏病发作（急性冠状动脉综合征）
+
+　一项关于心脏病发作患者吸氧的 Cochrane 系统综述纳入了五项随机对照试验的证据；这些试验比较了疑似或确诊心脏病发作且吸入氧气的患者与情况相似但吸入空气的患者（证据更新至 2016 年 6 月）（Cabello 等，2016）。这些试验共纳入 1,173 名受试者，其中 32 人死亡。两组死亡率相近（极低确定性证据）。在疼痛方面，无论是直接测量疼痛，还是以阿片类药物使用情况作为疼痛的替代指标，氧气均无镇痛作用（低确定性证据）。在心脏病发作后的并发症方面，与空气组相比，氧气对给氧组多种并发症的影响均不明确（低确定性证据）。总之，目前没有证据支持对心脏病发作患者常规吸氧，也不能排除吸氧可能造成伤害。
+
+　Abuzaid 等（2018）开展的一项更新的系统综述和荟萃分析共纳入七项研究，其中 3,842 名急性心肌梗死（心脏病发作）后患者接受氧疗，3,860 名患者未接受氧疗。高确定性证据显示，与不给氧相比，氧疗并未降低全因死亡、缺血或心肌梗死复发、心力衰竭或心律失常的风险。这些结果证实，常规氧疗对急性心肌梗死患者没有实质性益处。
+
+### 急性卒中的补充氧气
+
+　ILCOR 就急性卒中患者使用补充氧气开展了一项系统综述（Chang 等，2020），纳入八项随机对照试验和一项回顾性观察研究的证据。2022 年进行的后续证据更新未发现任何会改变初始综述结论的新研究。
+
+　就 1 周、3 个月、6 个月和 1 年时的生存结局而言，尚未显示给予补充氧气有益（三项随机对照试验提供的中等确定性证据）。同样，六项随机对照试验和一项观察性研究均未显示补充氧气对 1 周、3 个月或 6 个月时的神经功能结局有益（中等至极低确定性证据）。不过，其中一项随机对照试验显示，其结局指标之一“1 周时美国国立卫生研究院卒中量表（NIHSS）评分改善超过 4 分”的发生概率较高（中等确定性证据）；另一项随机对照试验也显示 7 个月时有获益（低确定性证据）。
+
+　在生活质量结局方面，两项随机对照试验均未显示补充氧气有益，其中一项甚至显示生活质量更低（低确定性证据）。一项观察性研究还考察了并发症，结果未显示补充氧气与出院时肺炎、肺水肿或使用无创正压通气之间存在关联。不过，该研究显示医院获得性肺炎发生率较低，而气管插管率及呼吸系统并发症发生率较高（极低确定性证据）。
+
+### 溺水时的补充氧气
+
+#### 溺水事件
+
+　Bierens 等（2020）为制定 2021 年《心肺复苏与心血管急救科学及治疗建议国际共识》开展了一项范围综述，结果认为，指导溺水事件中院前氧疗的特异性证据不足。然而，溺水死亡的主要原因是心脏、大脑等重要器官供氧不足，这突显了迅速恢复氧合的极端重要性。该综述发现的间接证据提示，溺水患者经常需要补充氧气。
+
+　复苏科学其他领域的研究表明，持续低氧和高氧均与不良结局相关。尽管脉搏血氧测定可能不可靠，尤其是在冷水浸泡后，但在恢复自主循环后，如条件允许，其仍可用于指导持续滴定 FIO₂（吸入氧浓度）。
+
+　由于缺乏关于溺水后氧合的专门研究，应遵循 ILCOR 现有的自主循环恢复（ROSC）后氧合治疗建议。即初始使用 100% 吸入氧；一旦能够测量动脉血氧饱和度或动脉血氧分压，则转为滴定给氧，将动脉血氧饱和度维持在正常范围内。
+
+#### 溺水后心脏骤停
+
+　ILCOR 的范围综述还检索了有关浸没事件后院前使用氧气的研究，但未发现符合条件的研究（Bierens 等，2021）；2023 年证据更新后仍未发现相关研究（Berg 等，2023a；Berg 等，2023b）。观察性研究提供的间接证据发现，低氧、给氧与较差结局之间存在关联。由于缺乏溺水时使用氧气的专门研究，ILCOR 认为应沿用恢复自主呼吸后给氧的现有治疗建议。该建议指导急救员避免低氧血症和高氧血症：在能够测量动脉血氧饱和度或动脉血氧分压之前，使用 100% 吸入氧。如果患者呼吸正常，可给予补充氧气，并将目标血氧饱和度设为 94%～98%。
+
+　如有条件，ILCOR 建议接受过培训的施救者在对溺水后发生心脏骤停的成人和儿童进行院前复苏时，使用尽可能高的吸入氧浓度（良好实践要点）。
+
+### 补充氧气与心肺复苏
+
+#### 心肺复苏期间
+
+　长期以来，人们一直认为，发生心脏骤停时只要条件允许，给予 100% 氧气是适当的。然而，在其他医疗紧急情况下，常规使用 100% 氧气正受到越来越多的质疑。本主题参考了 2015 年《心肺复苏与心血管急救科学及治疗建议国际共识》（Soar 等，2015）和 2020 年 ILCOR 证据更新（Berg 等，2020；Soar 等，2020）。
+
+　尚无成人研究直接比较心脏骤停期间最高吸入氧浓度与其他吸入氧浓度的效果。
+
+　对于“存活至出院且神经功能结局良好（脑功能分级［CPC］为 1 或 2 级）”这一关键结局，一项观察性研究测量了 145 名院外心脏骤停（OHCA）患者在心肺复苏期间的 PaO₂ 水平，提供了极低质量证据。研究发现，中等 PaO₂ 水平与低 PaO₂ 水平之间，以及高 PaO₂ 水平与低 PaO₂ 水平之间，结局均无显著差异。
+
+　对于自主循环恢复（ROSC）这一重要结局，同一项研究显示，PaO₂ 水平较高的患者 ROSC 率有所提高。具体而言，与低 PaO₂ 相比，中等 PaO₂ 的结局更好；与低 PaO₂ 相比，高 PaO₂ 的结局更好；与中等 PaO₂ 相比，高 PaO₂ 的结局也更好。
+
+　在该研究中，所有患者均接受气管插管，并在心肺复苏期间吸入 100% 氧气。心肺复苏期间 PaO₂ 较低患者的结局较差，可能反映其病情更为严重，而非氧水平的直接作用。
+
+#### 自主循环恢复后
+
+　临床前研究提示，心脏骤停后高氧可能有害。不过，这些结果能否适用于人类仍不确定。本摘要参考了 2015 年《心肺复苏与心血管急救科学及治疗建议国际共识》（Soar 等，2015）和 2020 年 ILCOR 证据更新（Berg 等，2020；Soar 等，2020）。
+
+##### 自主循环恢复后 60 分钟内吸入 30% 氧气与吸入 100% 氧气的比较
+
+　对于“存活至出院且神经功能结局良好（CPC 为 1 或 2 级）”以及“存活至出院”这两项关键结局，一项纳入 32 名院外心脏骤停（OHCA）患者的随机对照试验发现，自主循环恢复（ROSC）后 60 分钟内吸入 30% 氧气与吸入 100% 氧气相比，结局无显著差异。
+
+##### 高氧与正常氧状态的比较
+
+###### 存活至 12 个月且神经功能结局良好（CPC 为 1 或 2 级）
+
+　一项提供极低质量证据的研究发现，在重症监护病房（ICU）治疗的最初 24 小时内，高氧与有害影响无关联。
+
+###### 存活至出院且神经功能结局良好（CPC 为 1 或 2 级）
+
+　观察性研究提供的低质量证据结果不一致。其中两项研究报告，与正常氧状态相比，高氧的结局较差。
+
+###### 神经功能结局（CPC 为 1 或 2 级）
+
+- 一项单中心研究纳入 170 名接受治疗性低温的 ICU 患者，其提供的极低质量证据提示，最初 24 小时内最高 PaO₂ 水平越高，结局越差。
+- 另一项纳入 193 名 ICU 患者的单中心研究发现，ROSC 后首次测得的 PaO₂ 水平与结局无关联。
+- 第三项单中心研究纳入 184 名 ICU 患者；无论在未调整分析还是调整后分析中，最初 24 小时机械通气期间的氧暴露量均与结局无关联。
+- 另有两项研究使用了神经功能结局良好的替代指标：
+  - 一项研究报告，与正常氧状态相比，高氧患者出院时具有独立生活功能的生存结局较差。
+  - 另一项研究发现，高氧与正常氧状态患者的出院回家率无差异。
+- 存活至出院（或 30 天生存）：
+  - 七项观察性研究提供的极低质量证据结果不一致。其中四项研究显示，与正常氧状态相比，高氧的结局较差。
+  - 一项研究发现，PaO₂ 每升高 100 mmHg，死亡风险增加 24%。
+- 存活至转出 ICU：
+  - 两项观察性研究提供的极低质量证据未发现高氧造成伤害。
+
+##### 低氧与正常氧状态的比较
+
+- 存活至出院（或 30 天生存）：
+  - 三项观察性研究中有两项提供的极低质量证据显示，与正常氧状态相比，低氧的结局较差。一项研究发现，低氧与较高的院内死亡率相关（60% 对 47%），但出院回家率无差异。
+  - 第三项研究根据患者进入 ICU 后最初 24 小时的 PaO₂ 水平进行分析，结果显示低氧与正常氧状态的结局无显著差异。
+- 存活至转出 ICU：
+  - 一项观察性研究提供的极低质量证据发现，低氧与较差结局相关。
+
+　总体而言，由于各项研究存在严重偏倚、混杂因素且结果不一致，有关心脏骤停后治疗期间最佳氧浓度的证据确定性仍极低。需要进一步研究，以明确在这一危重情境下高氧、正常氧状态和低氧的风险与益处。
+
+### 一氧化碳中毒时的补充氧气
+
+　关于在院外环境中对一氧化碳中毒患者使用补充氧气，自 2023 年以来尚未发现临床研究。
+
+　一项关于心脏骤停后恢复自主循环的成人患者氧和二氧化碳目标值的系统综述建议避免低氧血症和高氧血症（Berg 等，2020；Soar 等，2020）。该综述建议，在能够测量动脉血氧饱和度或动脉血氧分压之前，使用 100% 吸入氧。
+
+　一项较早的病例系列研究（Smith 和 Brandon，1970）报告了 206 名一氧化碳中毒患者的院前与院内处置及临床病程，而所有文献综述和指南（Jüttner 等，2021）均侧重于院内处置。所有文章均指出，需要立即给予高浓度补充氧气治疗。
+
+　英格兰公共卫生署和加拿大职业健康与安全中心建议，对一氧化碳中毒者给予氧气（加拿大职业健康与安全中心，2017；英格兰公共卫生署，2019）。
+
+### 补充氧气与潜水急症
+
+　2024 年《心肺复苏与心血管急救科学及治疗建议国际共识》中概述了补充氧气的使用（Greif 等，2024a；Greif 等，2024b）。
+
+　三项病例系列研究考察了减压病患者的氧气使用情况，其中一项研究专门分析了连续收集的 2,231 份潜水损伤报告中 1,045 个病例的急救给氧情况。从症状出现到给氧的时间中位数为 2.2 小时，从浮出水面到给氧的时间中位数为 4 小时。
+
+　主要发现包括：
+
+- 14% 的病例症状持续完全缓解。
+- 51% 的病例症状有所改善。
+- 浮出水面后任何时间给予氧气，均可降低需要多次再加压治疗的可能性。
+
+　该综述发现的其他文章包括文献综述、一篇医学期刊综述性文章和一项实验研究。Blake 等（2020）开展的实验研究考察了健康潜水员使用不同无创给氧装置和流量时的组织氧合水平。
+
+　该综述发现的其他文章包括文献综述、一篇医学期刊综述性文章和一项实验研究。Blake 等（2020）开展的实验研究考察了健康潜水员使用不同无创给氧装置和流量时的组织氧合水平。
+
+　这些发现突显了急救给氧在处置潜水急症中的潜在益处，也强调需要进一步研究以优化其应用。
+
+### 脉搏血氧测定在急救环境中的应用
+
+　脉搏血氧测定是一种简便、无创的工具，可用于在医疗机构和院外环境中评估呼吸与循环状况。近年来，这项技术在家庭急救包（尤其是在 COVID-19 疫情期间）以及健身手环、智能手表等可穿戴设备中日益普及。在紧急情况下，脉搏血氧测定能够提供有关血氧饱和度的重要信息。
+
+　2022 年 ILCOR 的一项范围综述以脉搏血氧测定的实用性为重点（Singletary 等，2023）；为制定 2023 年 ILCOR《科学共识及治疗建议》（CoSTR），研究人员又在 2023 年更新了文献检索（Berg 等，2023a；Berg 等，2023b）。不过，所有检索到的文章均被排除，因为这些文章评估的是因已知且已确诊疾病而参加家庭监测项目的患者。
+
+　尽管该综述的目的并非评估不同皮肤色素沉着情况下脉搏血氧测定的准确性，但仍发现了一些探讨这一问题的研究：
+
+　一项研究发现，与白人个体相比，黑人、亚裔或混合族裔的个体，其脉搏血氧测定值与动脉血气分析所测血氧饱和度之间的差异更大，而且脉搏血氧测定通常会高估血氧饱和度。
+
+　另一项研究报告，黑人患者发生隐匿性低氧血症（脉搏血氧测定未检出的低氧血症）的频率接近白人患者的三倍。
+
+#### 脉搏血氧测定的局限性
+
+　尽管脉搏血氧测定设备已广泛普及，但由于现有证据不足以支持或反对急救员使用此项技术，其在急救情境中的有效性仍无定论。对其局限性的担忧包括：
+
+- 系统性高估：皮肤色素较深者的测量误差更大。
+- 环境和物理因素：极端温度、移动、振动（例如转运途中）可能导致设备工作异常，阳光等外部光源也可能产生干扰。
+- 患者特异性因素：心律和心输出量、慢性呼吸系统疾病、指甲厚度、指甲油、皮肤灌注和皮肤温度。
+- 设备局限性：设备的准确度和校准情况；传感器与光源的尺寸及朝向差异；电池电量；以及设备积尘、污损或损坏等状况。对于一氧化碳中毒，大多数脉搏血氧仪会错误地显示正常或偏高的血氧饱和度，不过某些新型脉搏血氧仪也能测量血液中的一氧化碳水平。
+- 监管方面的担忧：许多非处方销售的脉搏血氧仪尚未获得当地监管机构的批准或许可。
+
+　尽管脉搏血氧测定在某些特定急救情境中可能有用，但其可靠性会受到环境条件、设备质量和使用者人口学特征等诸多因素的影响。这些局限性突显了进一步开展研究并加强监管监督的必要性，以确保该技术用于急救时的准确性和有效性。
+
+------------------------------------------------------------------------
+
+## 指南参考文献
+
+1.  Singletary, E. M., Charlton, N. P., Epstein, J. L., Ferguson, J. D., Jensen, J. L., MacPherson, A. I., Pellegrino, J. L., Smith, W. W. R., Swain, J. M., Lojero-Wheatley, L. F., & Zideman, D. A. (2015). Part 15: First Aid: 2015 American Heart Association and American Red Cross Guidelines update for first aid. Circulation, 132(18_suppl_2), S574-S589. <https://doi.org/10.1161/cir.0000000000000269>
+
+2.  Macneil, F., Chang, W., Orkin, A., Djarv, T., Singletary, E., & Carlson, J on behalf of the International Liaison Committee on Resuscitation First Aid Task Force. (2022). Use of supplementary oxygen in first aid. First Aid Task Force synthesis of a scoping review. International Liaison Committee on Resuscitation (ILCOR) Advanced Life Support Task Force, 2022 November 24, 2022. <http://ilcor.org>
+
+3.  Kopsaftis, Z., Carson-Chahhoud, K. V., Austin, M. A., & Wood-Baker, R. (2020). Oxygen therapy in the pre-hospital setting for acute exacerbations of chronic obstructive pulmonary disease. Cochrane Database of Systematic Reviews, 1(1), CD005534. <https://doi.org/10.1002/14651858.cd005534.pub3>
+
+4.  Cabello, J. B., Burls, A., Emparanza, J. I., Bayliss, S. E., & Quinn, T. (2016). Oxygen therapy for acute myocardial infarction. Cochrane Database of Systematic Reviews, 12(12), CD007160. <https://doi.org/10.1002/14651858.cd007160.pub4>
+
+5.  Abuzaid, A., Fabrizio, C., Felpel, K., Al Ashry, H. S., Ranjan, P., Elbadawi, A., Mohamed, A. H., Barssoum, K., & Elgendy, I. Y. (2018). Oxygen therapy in patients with acute myocardial infarction: A systemic review and meta-analysis. The American Journal of Medicine, 131(6), 693-701. <https://doi.org/10.1016/j.amjmed.2017.12.027>
+
+6.  Bierens, J., Barcala Furelos, R., Beerman, S., Claesson, A., Dunn, C., Elsenga, H., Gomez, C., Morgan, P.,Bierens, J., Barcala-Furelos, R., Beerman, S., Claesson, A., Dunne, C., Elsenga, H., Abelairas-Gomez, C., Morgan, P., Mecrow, T., Pereira, J., Scapigliati, A.,…Perkins, G.D. on behalf of the International Liaison Committee on Resuscitation Basic Life Support Task Force(s). (2020). Prehospital oxygen in drowning. Review and task force insights. <http://ilcor.org>
+
+7.  Bierens, J., Abelairas-Gomez, C., Barcala Furelos, R., Beerman, S., Claesson, A., Dunne, C., Elsenga, H. E., Morgan, P., Mecrow, T., Pereira, J. C., Scapigliati, A., Seesink, J., Schmidt, A., Sempsrott, J., Szpilman, D., Warner, D. S., Webber, J., Johnson, S., Olasveengen, T.,…Perkins, G. D. (2021). Resuscitation and emergency care in drowning: A scoping review. Resuscitation, 162, 205-217. <https://doi.org/10.1016/j.resuscitation.2021.01.033>
+
+8.  Berg, K. M., Bray, J. E., Ng, K.-C., Liley, H. G., Greif, R., Carlson, J. N., Morley, P. T., Drennan, I. R., Smyth, M., & Scholefield, B. R. (2023). 2023 International consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: Summary From the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces. Resuscitation, 195, 109992. <https://doi.org/10.1016/j.resuscitation.2023.109992>
+
+9.  Berg, K. M., Bray, J. E., Ng, K.-C., Liley, H. G., Greif, R., Carlson, J. N., Morley, P. T., Drennan, I. R., Smyth, M., Scholefield, B. R., Weiner, G. M., Cheng, A., Djärv, T., Abelairas-Gómez, C., Acworth, J., Andersen, L. W., Atkins, D. L., Berry, D. C., Bhanji, F.,…Collaborators. (2023). 2023 International consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: Summary From the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces. Circulation, 148(24), e187-e280. <https://doi.org/10.1161/cir.0000000000001179>
+
+10. Soar, J., Callaway, C. W., Aibiki, M., Böttiger, B. W., Brooks, S. C., Deakin, C. D., Donnino, M. W., Drajer, S., Kloeck, W., Morley, P. T., & Advanced Life Support Chapter Collaborators. (2015). Part 4: Advanced life support: 2015 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations. Resuscitation, 95, e71-e120.
+
+11. Berg, K., Holmberg, M., Nicholson, T., Nolan, J., Reynolds, J., Schexnayder, S., Nation, K., & Soar, J - on behalf of the International Liaison Committee on Resuscitation Advanced Life Support Task Force. (2020). Oxygenation and ventilation targets in adults with return of spontaneous circulation after cardiac arrest, Consensus on Science with Treatment Recommendations. <http://ilcor.org>
+
+12. Soar, J., Berg, K. M., Andersen, L. W., Böttiger, B. W., Cacciola, S., Callaway, C. W., Couper, K., Cronberg, T., D'Arrigo, S., Deakin, C. D., Donnino, M. W., Drennan, I. R., Granfeldt, A., Hoedemaekers, C. W. E., Holmberg, M. J., Hsu, C. H., Kamps, M., Musiol, S., Nation, K. J.,…Nolan, J. P. (2020). Adult advanced life support: 2020 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations. Resuscitation, 156, A80-a119. <https://doi.org/10.1016/j.resuscitation.2020.09.012>
+
+13. Smith, J. S., & Brandon, S. (1970). Acute carbon monoxide poisoning—3 years experience in a defined population. Postgraduate Medical Journal, 46(532), 65-70. <https://doi.org/10.1136/pgmj.46.532.65>
+
+14. Jüttner, B., Busch, H.-J., Callies, A., Dormann, H., Janisch, T., Kaiser, G., Körner-Göbel, H., Kluba, K., Kluge, S., & Leidel, B. A. (2021). S2k guideline diagnosis and treatment of carbon monoxide poisoning. GMS German Medical Science, 19, Doc13.
+
+15. Greif, R., Bray, J., Djärv, T., Drennan, I., Liley, H., Ng, K., Cheng, A., Douma, M., Scholefield, B., Smyth, M., Weiner, G., Abelairas-Gómez, C., Acworth, J., Anderson, N., Atkins, D., Berry, D., Bhanji, F., Böttiger, B., Bradley, R.,…Berg, K. (2024). 2024 International consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces. Circulation, 150(24), e580-e687. <https://doi.org/10.1161/CIR.0000000000001288>
+
+16. Greif, R., Bray, J. E., Djärv, T., Drennan, I. R., Liley, H. G., Ng, K. C., Cheng, A., Douma, M. J., Scholefield, B. R., Smyth, M., Weiner, G., Abelairas-Gómez, C., Acworth, J., Anderson, N., Atkins, D. L., Berry, D. C., Bhanji, F., Böttiger, B. W., Bradley, R. N.,…Berg, K. M. (2024). 2024 International consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces. Resuscitation, 205, 110414. <https://doi.org/10.1016/j.resuscitation.2024.110414>
+
+17. Singletary, E., Douma, M., Kung, J., Myhre, C., & MacKenzie, E. on behalf of the International Liaison Committee on Resuscitation First Aid Task Force. (2023). Use of pulse oximetry in the first aid setting: FATF scoping review. <https://costr.ilcor.org/document/pulse-oximetry-use-in-the-first-aid-setting-fatf-scoping-review>
