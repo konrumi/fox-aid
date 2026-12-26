@@ -153,22 +153,22 @@ flowchart TD
 
 ## 指南
 
-- 如果患者无反应且呼吸异常，可以合理推定其发生了心脏骤停。`**`
+- **如果患者无反应且呼吸异常，可以合理推定其发生了心脏骤停。**`**`
 - 仅凭检查脉搏判断是否发生心脏骤停并不可靠。`**`
-- 如条件允许，单独在场且持有手机的旁观者应呼叫帮助，开启手机扬声器或其他免提功能，并立即开始 CPR；需要时可在紧急医疗调度员的指导下实施。`**`
+- **如条件允许，单独在场且持有手机的旁观者应呼叫帮助，开启手机扬声器或其他免提功能，并立即开始 CPR**；需要时可在紧急医疗调度员的指导下实施。`**`
 - 如果不确定患者是否发生心脏骤停，急救提供者应开始 CPR，无须担心会造成额外伤害。`**`
 - 经过培训、具备能力且愿意实施的急救提供者，可对所有无反应且呼吸异常的青少年和成人实施人工呼吸和胸外按压。`*`
 - CPR 可以先从胸外按压开始，而不是先进行人工呼吸。`*`
-- 对无反应且呼吸异常的青少年和成人，应在胸部中央（即胸骨下半部），实施胸外按压。`*`
-- 胸外按压频率应为每分钟 100～120 次。`**`
-- 胸外按压深度应约为 5 cm（2 英寸），并避免超过 6 cm（2.4 英寸）。`*`
+- **对无反应且呼吸异常的青少年和成人，应在胸部中央（即胸骨下半部），实施胸外按压。**`*`
+- **胸外按压频率应为每分钟 100～120 次。**`**`
+- **胸外按压深度应约为 5 cm（2 英寸），并避免超过 6 cm（2.4 英寸）。**`*`
 - 如条件允许，急救提供者应在坚实平面上实施胸外按压，但不应为了移动患者而明显延误开始按压。`*`
-- 每次按压间隙，急救提供者应避免倚压患者胸部，以使胸廓充分回弹。`*`
+- **每次按压间隙，急救提供者应避免倚压患者胸部，以使胸廓充分回弹。**`*`
 - 为减轻疲劳的影响，应尽可能每两分钟轮换一次实施胸外按压的急救提供者。`**`
 - 不建议为改善复苏效果而使用实时 CPR 反馈装置。`**`
-- 对愿意且能够实施人工呼吸者，应按 30 次胸外按压与 2 次人工呼吸（30:2）的比例，对无反应且呼吸异常的青少年和成人实施 CPR。`**`
+- **对愿意且能够实施人工呼吸者，应按 30 次胸外按压与 2 次人工呼吸（30:2）的比例，对无反应且呼吸异常的青少年和成人实施 CPR。**`**`
 - 为实施两次人工呼吸而中断胸外按压的时间应少于 10 秒。`**`
-- 急救提供者实施口对口人工呼吸时，每次向患者吹气的时间应为 1 秒，以使胸廓隆起。无论心脏骤停的原因如何，所有患者均应采用相同的初始潮气量。`*`
+- **急救提供者实施口对口人工呼吸时，每次向患者吹气的时间应为 1 秒，以使胸廓隆起。**无论心脏骤停的原因如何，所有患者均应采用相同的初始潮气量。`*`
 - 如有自动体外除颤器（AED），在设置 AED 的过程中，急救提供者应继续实施 CPR；只有当 AED 准备分析心律以及在有指征时准备实施电击时，才暂停 CPR。`**`
 - 在任何环境中，对无反应且呼吸异常的青少年或成人实施电击后，都应立即恢复胸外按压。电击前后中断胸外按压的时间均应尽可能缩短。`**`
 - 对肥胖患者，急救提供者应采用标准 CPR 操作流程。`*`
@@ -196,6 +196,30 @@ flowchart TD
 - 为使胸外按压更有效，应将惯用手掌根置于胸骨上，非惯用手叠放在惯用手上方。
 - 如果患者为青少年，优先实施包含人工呼吸的 CPR。
 - 接受 CPR 的成人需要高级医疗救治。在无法获得此类救治的环境中，急救提供者应优先维护所照护患者的尊严。
+
+> 🦊💬 **提示**
+>
+> 　有效的胸外心脏按压，可以产生 60\~80 mmHg 的收缩期峰压，使血液流向肺部，经过氧交换为脑和其他重要器官提供氧气。为保证组织器官有效的血流灌注，胸外按压必须有效。中国红十字会对此给出了以下要点：
+>
+> • **确定按压部位**
+>
+> 　按压胸骨下半部（图 9-1）。通过两乳头连线中点定位（图 9-2）；难以准确判断乳头位置时，可通过“滑行法”定位，一手中指沿患者肋弓下方，向上方滑行至两肋弓交汇处，食指紧贴中指并拢，另一手的掌根部紧贴第一只手的食指平方，使掌根横轴与胸骨长轴重合，即为胸骨下半部（图 9-3）。
+
+![图 9-1：按压部位示意。](images/cpr-compression-position.png){.lightbox fig-alt="按压部位示意。"}
+
+![图 9-2：通过两乳头连线中点定位按压位置。](images/find-cpr-compression-position-1.png){.lightbox fig-alt="通过两乳头连线中点定位按压位置。"}
+
+![图 9-3：通过滑行法定位按压位置。](images/find-cpr-compression-position-2.png){.lightbox fig-alt="通过滑行法定位按压位置。"}
+
+> • **按压姿势**
+>
+> 　按压时，一手掌紧贴患者胸壁，另一手掌重叠放在此手背上，双手十指相扣。手掌根部长轴与胸骨长轴确保一致，有力压在胸骨上（图 9-4）。
+>
+> 　肘关节伸直，上肢呈直线，双肩位于手上方，保证每次按压的方向与胸骨垂直（图 9-5）。
+
+![图 9-4：按压姿势参考。](images/find-cpr-compression-state-1.png){.lightbox fig-alt="按压姿势参考。"}
+
+![图 9-5：按压姿势参考。](images/find-cpr-compression-state-2.png){.lightbox fig-alt="按压姿势参考。"}
 
 ## 生存行为链
 
@@ -250,9 +274,9 @@ flowchart TD
 >
 > ▹ **识别方法**
 >
-> 　IFRC 2025 指南中强调，应开放患者气道并保持气道通畅，通过“看、听、感觉”评估患者是否存在正常呼吸（图 9），且判断时间不应超过 10 秒。
+> 　IFRC 2025 指南中强调，应开放患者气道并保持气道通畅，通过“看、听、感觉”评估患者是否存在正常呼吸（图 10），且判断时间不应超过 10 秒。
 
-![图 9：通过“看、听、感受”评估患者是否呼吸正常。](images/look-listen-feel-assess-breathing.png){.lightbox fig-alt="通过“看、听、感受”评估患者是否呼吸正常。"}
+![图 10：通过“看、听、感受”评估患者是否呼吸正常。](images/look-listen-feel-assess-breathing.png){.lightbox fig-alt="通过“看、听、感受”评估患者是否呼吸正常。"}
 
 > 　根据 AHA、ERC 等指南，正常呼吸与典型濒死样呼吸主要有如下维度的区别（表 1）[@kleinman2025-aha-adult-bls] [@smyth2025-erc-adult-bls] [@aha2025-bls-provider-manual]。IFRC 及 ERC 指南都明确指出，当评估者对患者呼吸是否正常存在疑问时，均应推定为心脏骤停。
 
@@ -842,23 +866,23 @@ flowchart TD
 
 ## 指南参考文献
 
-1. Berdowski, J., Berg, R. A., Tijssen, J. G. P., & Koster, R. W. (2010). Global incidences of out-of-hospital cardiac arrest and survival rates: Systematic review of 67 prospective studies. Resuscitation, 81(11), 1479-1487. https://doi.org/10.1016/j.resuscitation.2010.08.006
+1.  Berdowski, J., Berg, R. A., Tijssen, J. G. P., & Koster, R. W. (2010). Global incidences of out-of-hospital cardiac arrest and survival rates: Systematic review of 67 prospective studies. Resuscitation, 81(11), 1479-1487. https://doi.org/10.1016/j.resuscitation.2010.08.006
 
-2. Tweed, W., & Wilson, E. (1977). Heart-Alert: emergency resuscitation training in the community. Canadian Medical Association Journal, 117(22), 1299-1403.
+2.  Tweed, W., & Wilson, E. (1977). Heart-Alert: emergency resuscitation training in the community. Canadian Medical Association Journal, 117(22), 1299-1403.
 
-3. Bobrow, B. J., Spaite, D. W., Berg, R. A., Stolz, U., Sanders, A. B., Kern, K. B., Vadeboncoeur, T. F., Clark, L. L., Gallagher, J. V., & Stapczynski, J. S. (2010). Chest compression–only CPR by lay rescuers and survival from out-of-hospital cardiac arrest. JAMA, 304(13), 1447-1454.
+3.  Bobrow, B. J., Spaite, D. W., Berg, R. A., Stolz, U., Sanders, A. B., Kern, K. B., Vadeboncoeur, T. F., Clark, L. L., Gallagher, J. V., & Stapczynski, J. S. (2010). Chest compression–only CPR by lay rescuers and survival from out-of-hospital cardiac arrest. JAMA, 304(13), 1447-1454.
 
-4. Kazaure, H. S., Roman, S. A., Rosenthal, R. A., & Sosa, J. A. (2013). Cardiac arrest among surgical patients: an analysis of incidence, patient characteristics, and outcomes in ACS-NSQIP. JAMA Surgery, 148(1), 14-21.
+4.  Kazaure, H. S., Roman, S. A., Rosenthal, R. A., & Sosa, J. A. (2013). Cardiac arrest among surgical patients: an analysis of incidence, patient characteristics, and outcomes in ACS-NSQIP. JAMA Surgery, 148(1), 14-21.
 
-5. Huang, Q., Hu, C., & Mao, J. (2016). Are Chinese students willing to learn and perform bystander cardiopulmonary resuscitation? The Journal of Emergency Medicine, 51(6), 712-720. https://doi.org/10.1016/j.jemermed.2016.02.033
+5.  Huang, Q., Hu, C., & Mao, J. (2016). Are Chinese students willing to learn and perform bystander cardiopulmonary resuscitation? The Journal of Emergency Medicine, 51(6), 712-720. https://doi.org/10.1016/j.jemermed.2016.02.033
 
-6. Papalexopoulou, K., Chalkias, A., Dontas, I., Pliatsika, P., Giannakakos, C., Papapanagiotou, P., Aggelina, A., Moumouris, T., Papadopoulos, G., & Xanthos, T. (2014). Education and age affect skill acquisition and retention in lay rescuers after a European Resuscitation Council CPR/AED course. Heart & Lung, 43(1), 66-71. https://doi.org/10.1016/j.hrtlng.2013.09.008
+6.  Papalexopoulou, K., Chalkias, A., Dontas, I., Pliatsika, P., Giannakakos, C., Papapanagiotou, P., Aggelina, A., Moumouris, T., Papadopoulos, G., & Xanthos, T. (2014). Education and age affect skill acquisition and retention in lay rescuers after a European Resuscitation Council CPR/AED course. Heart & Lung, 43(1), 66-71. https://doi.org/10.1016/j.hrtlng.2013.09.008
 
-7. Sopka, S., Biermann, H., Rossaint, R., Rex, S., Jäger, M., Skorning, M., Heussen, N., & Beckers, S. K. (2013). Resuscitation training in small-group setting – gender matters. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine, 21, 30. https://doi.org/10.1186/1757-7241-21-30
+7.  Sopka, S., Biermann, H., Rossaint, R., Rex, S., Jäger, M., Skorning, M., Heussen, N., & Beckers, S. K. (2013). Resuscitation training in small-group setting – gender matters. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine, 21, 30. https://doi.org/10.1186/1757-7241-21-30
 
-8. Bolle, S. R., Scholl, J., & Gilbert, M. (2008). Can video mobile phones improve CPR quality when used for dispatcher assistance during simulated cardiac arrest? Acta Anaesthesiologica Scandinavica, 53(1), 116-120. https://doi.org/10.1111/j.1399-6576.2008.01779.x
+8.  Bolle, S. R., Scholl, J., & Gilbert, M. (2008). Can video mobile phones improve CPR quality when used for dispatcher assistance during simulated cardiac arrest? Acta Anaesthesiologica Scandinavica, 53(1), 116-120. https://doi.org/10.1111/j.1399-6576.2008.01779.x
 
-9. Bång, A., Herlitz, J., & Holmberg, S. (2000). Possibilities of implementing dispatcher-assisted cardiopulmonary resuscitation in the community. Resuscitation, 44(1), 19-26. https://doi.org/10.1016/s0300-9572(99)00163-x
+9.  Bång, A., Herlitz, J., & Holmberg, S. (2000). Possibilities of implementing dispatcher-assisted cardiopulmonary resuscitation in the community. Resuscitation, 44(1), 19-26. https://doi.org/10.1016/s0300-9572(99)00163-x
 
 10. Lam, K.-K., Lau, F.-L., Chan, W.-K., & Wong, W.-N. (2007). Effect of severe acute respiratory syndrome on bystander willingness to perform cardiopulmonary resuscitation (CPR)–is compression–only preferred to standard CPR? Prehospital and Disaster Medicine, 22(4), 325-329. https://doi.org/10.1017/s1049023x00004957
 
